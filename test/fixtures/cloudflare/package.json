@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "@astrojs/cloudflare": "^14.4.3",
-    "astro": "^7.4.4",
+    "@astrojs/cloudflare": "^14.4.9",
+    "astro": "^7.4.13",
     "astro-cards": "workspace:*",
-    "wrangler": "^4.156.0"
+    "wrangler": "^4.169.0"
   }
 }
