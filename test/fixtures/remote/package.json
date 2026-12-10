@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "astro-cards": "workspace:*"
   }
 }
