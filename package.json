@@ -65,7 +65,7 @@
     "@stagelint/stagelint": "^0.2.2",
     "@types/jest-image-snapshot": "^6.4.2",
     "@types/node": "^22.20.7",
-    "astro": "^7.4.14",
+    "astro": "^7.5.0",
     "jest-image-snapshot": "^6.5.2",
     "sharp": "^0.35.6",
     "tsdown": "^0.23.8",
