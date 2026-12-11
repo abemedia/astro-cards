@@ -68,7 +68,7 @@
     "astro": "^7.4.14",
     "jest-image-snapshot": "^6.5.2",
     "sharp": "^0.35.6",
-    "tsdown": "^0.23.8",
+    "tsdown": "^0.23.9",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   }
